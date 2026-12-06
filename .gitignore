@@ -1,0 +1,15 @@
+# STM32CubeIDE build output
+/Debug/
+/Release/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+*.list
+*.su
+
+# Local IDE state
+/.settings/
+/.metadata/
